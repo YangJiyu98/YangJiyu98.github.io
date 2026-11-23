@@ -6,6 +6,10 @@ description: "Is Finn free? What data does it keep? Which iPhones and Apple Watc
 faq:
   - q: "Is Finn free?"
     a: "Yes. Finn is free to download from the App Store, with no ads and no account. The Shop sells optional decorations for your aquarium. Money doesn't change which animals you meet or the odds."
+  - q: "Does Finn have in-app purchases?"
+    a: "Yes, optional ones. The Shop sells 13 decorations for your aquarium, from US$0.99 each, and a Supporter pack for US$9.99 that unlocks all of them and every new one. Decorations are only for looks. They never change which animals you meet."
+  - q: "Is Finn the same as Finns SwimLog?"
+    a: "No. Finns SwimLog is a different app from a different developer. Finn: Swim & Snorkel Buddy is the Apple Watch swim and snorkel buddy with thirty sea animals to collect."
   - q: "Does Finn have an account or collect data?"
     a: "No account and no server of ours. Your swims, animals and settings stay on your Apple Watch and iPhone, with a copy of Finn's own records in your private iCloud. Health data stays in Apple Health. There are no analytics, no tracking and no advertising."
   - q: "Which iPhones and Apple Watches does Finn work with?"
@@ -14,6 +18,7 @@ faq:
     a: "No. Finn is for fun. It gives no decompression, no-stop or ascent information, and it never asks you to go deeper or stay longer."
   - q: "How deep does Finn read?"
     a: "The depth sensor reads to 6 metres. Below that Finn keeps counting time but cannot show depth until you come back up."
+last_modified_at: 2026-11-22
 ---
 # Finn FAQ
 
@@ -22,6 +27,8 @@ Short answers about [Finn: Swim & Snorkel Buddy](/finn/), a free app for Apple W
 ## Price and what is free
 
 **Is Finn free?** Yes. Finn is free to download from the App Store. It has no ads and no account.
+
+**Does Finn have in-app purchases?** Yes, optional ones, all in the Shop. Nothing else in Finn costs money.
 
 **What does the Shop sell?** Decorations for your aquarium, and nothing else. Three are free. Thirteen are one-time purchases from US$0.99 to US$4.99, or you can get all of them, and every new one, with the Supporter pack for US$9.99. They show in your tank on iPhone and on your watch.
 
@@ -60,6 +67,10 @@ Full detail is in the [privacy policy](/finn/privacy).
 **Will Finn warn me if something goes wrong?** No. Finn is not a safety device and does not replace a human buddy. See [snorkelling with a buddy](/finn/snorkelling-with-a-buddy-safety).
 
 **What happens if I forget to end a swim?** On watches with a depth sensor, Finn ends and saves the swim itself after fifteen minutes out of the water. On other watches it runs until you end it.
+
+## Other apps
+
+**Is Finn the same as Finns SwimLog?** No. Finns SwimLog is a different app from a different developer. Finn: Swim & Snorkel Buddy is the Apple Watch swim and snorkel buddy with thirty sea animals to collect.
 
 ## More
 

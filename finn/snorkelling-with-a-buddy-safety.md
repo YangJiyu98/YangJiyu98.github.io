@@ -3,6 +3,7 @@ layout: finn
 title: "Snorkelling with a buddy: how to stay safe"
 permalink: /finn/snorkelling-with-a-buddy-safety
 description: "Plain safety habits for snorkelling with a partner: check conditions, stay in reach, watch for boats and tiredness, and look without touching."
+last_modified_at: 2026-11-22
 ---
 # Snorkelling with a buddy: how to stay safe
 

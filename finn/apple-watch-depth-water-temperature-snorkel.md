@@ -3,6 +3,7 @@ layout: finn
 title: "Can Apple Watch measure depth and water temperature when you snorkel?"
 permalink: /finn/apple-watch-depth-water-temperature-snorkel
 description: "Which Apple Watches can read depth and water temperature while you swim or snorkel, how deep they go, and how Finn shows it."
+last_modified_at: 2026-11-22
 ---
 # Can Apple Watch measure depth and water temperature when you snorkel?
 

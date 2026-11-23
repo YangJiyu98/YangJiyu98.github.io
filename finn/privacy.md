@@ -3,6 +3,7 @@ layout: finn
 title: Finn privacy policy
 description: "How Finn handles your information: no account, no server of its own, no tracking. Your swims stay on your devices and in your own private iCloud."
 permalink: /finn/privacy
+last_modified_at: 2026-11-22
 ---
 # Finn privacy policy
 

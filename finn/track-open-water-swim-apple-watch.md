@@ -3,6 +3,7 @@ layout: finn
 title: "How to track an open-water swim on Apple Watch"
 permalink: /finn/track-open-water-swim-apple-watch
 description: "How to record an open-water swim with Apple Watch: pick the right workout, let GPS find you, end the swim cleanly, and what to check afterwards."
+last_modified_at: 2026-11-22
 ---
 # How to track an open-water swim on Apple Watch
 

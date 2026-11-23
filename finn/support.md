@@ -3,6 +3,7 @@ layout: finn
 title: Finn support
 description: "Contact and common questions for Finn, the swim and snorkel buddy for Apple Watch and iPhone."
 permalink: /finn/support
+last_modified_at: 2026-11-22
 ---
 # Finn support
 

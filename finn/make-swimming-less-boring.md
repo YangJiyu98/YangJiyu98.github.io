@@ -3,8 +3,11 @@ layout: finn
 title: "How to make lap swimming less boring"
 permalink: /finn/make-swimming-less-boring
 description: "Practical ways to make lap and open-water swimming more fun: small goals, variety, a swim partner, and a game on your Apple Watch."
+last_modified_at: 2026-11-22
 ---
 # How to make lap swimming less boring
+
+Want swimming to feel more like a game? [Finn](/finn/collect-sea-animals-apple-watch) is a free Apple Watch app where a pixel animal swims with you and you collect new sea animals as you go.
 
 **Short answer:** change one thing at a time. Give each swim a small job, mix your strokes, swim with someone, and add a reason to look forward to the next one.
 
