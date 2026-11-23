@@ -1,6 +1,6 @@
 # Finn: Swim & Snorkel Buddy
 
-> Finn is a free app for Apple Watch and iPhone. A pixel animal swims with you on your wrist while you swim or snorkel, your swims are saved to a logbook, and after ten minutes in the water someone new might turn up and join your aquarium. It has no account and no server. It is for fun and is not a dive computer. Depth and water temperature need an Apple Watch Ultra or a Series 10 or later.
+> Finn is a free app for Apple Watch and iPhone. A pixel animal swims with you on your wrist while you swim or snorkel, your swims are saved to a logbook, and after ten minutes in the water someone new might turn up and join your aquarium. It has no account and no server. The Shop sells optional decorations for the aquarium, which never change which animals you meet. A copy of Finn's own records, never health data, is kept in the user's private iCloud. It is for fun and is not a dive computer. Depth and water temperature need an Apple Watch Ultra or a Series 10 or later.
 
 ## App
 

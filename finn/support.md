@@ -21,6 +21,10 @@ permalink: /finn/support
 
 **Does Finn work as a dive computer?** No. Finn is made for shallow water and gives no decompression or ascent information. Always swim and dive with proper training and instruments.
 
+**I got a new iPhone.** Sign in with the same Apple Account and keep iCloud on for Finn. Your swims, animals and tank come back, and heart rate and other numbers come back from Apple Health. Decorations you bought come back too. If one is missing, open the Shop and tap Restore Purchases.
+
+**A decoration says "Waiting for approval".** Ask to Buy is on for your account. It unlocks when the purchase is approved.
+
 **How do I delete a swim?** On iPhone, open the swim and tap Delete swim; on the watch, swipe it in the logbook. It goes from both devices, and animals you have already met stay in your aquarium.
 
-**Where is my data?** Only on your own watch and iPhone, and in Apple Health if you let Finn write there. See the [privacy policy](privacy).
+**Where is my data?** On your own watch and iPhone, in your private iCloud if iCloud is on for Finn, and in Apple Health if you let Finn write there. See the [privacy policy](privacy).

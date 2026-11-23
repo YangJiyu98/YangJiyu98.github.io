@@ -19,7 +19,7 @@ description: "Plain safety habits for snorkelling with a partner: check conditio
 
 - **Stay together.** Keep your buddy in sight, ideally within a few strokes. Take turns to look around for the other.
 - **Watch the shore and the boats.** Boat traffic is a real risk where snorkellers float. Stay clear of boat lanes and use a bright float.
-- **Mind tiredness and cold.** Currents can be stronger on the way back. Turn around before you are tired, not when you are.
+- **Turn back early.** Currents can be stronger on the way back. Turn around before you are tired, not when you are.
 - **Look, do not touch.** Do not touch or chase animals, and do not stand on coral. Some animals sting or are toxic.
 - **Do not hyperventilate before breath-hold dives.** Staying on the surface is safest if you are not trained.
 

@@ -5,9 +5,9 @@ permalink: /finn/faq
 description: "Is Finn free? What data does it keep? Which iPhones and Apple Watches work? Is it a dive computer? Plain answers about the Finn swim and snorkel app."
 faq:
   - q: "Is Finn free?"
-    a: "Yes. Finn is free to download from the App Store. It has no ads and no account. Nothing changes which animals you meet or the odds."
+    a: "Yes. Finn is free to download from the App Store, with no ads and no account. The Shop sells optional decorations for your aquarium. Money doesn't change which animals you meet or the odds."
   - q: "Does Finn have an account or collect data?"
-    a: "No account and no server. Your swims, animals and settings stay on your Apple Watch and iPhone. There are no analytics, no tracking and no advertising."
+    a: "No account and no server of ours. Your swims, animals and settings stay on your Apple Watch and iPhone, with a copy of Finn's own records in your private iCloud. Health data stays in Apple Health. There are no analytics, no tracking and no advertising."
   - q: "Which iPhones and Apple Watches does Finn work with?"
     a: "An Apple Watch with watchOS 26.5 or later, paired with an iPhone on iOS 26.5 or later. Depth and water temperature need an Apple Watch Ultra, or a Series 10 or later."
   - q: "Is Finn a dive computer?"
@@ -23,7 +23,9 @@ Short answers about [Finn: Swim & Snorkel Buddy](/finn/), a free app for Apple W
 
 **Is Finn free?** Yes. Finn is free to download from the App Store. It has no ads and no account.
 
-**Can I pay to meet more animals or get better odds?** No. Who you meet depends on the water, not on you. The odds are 60% common, 30% uncommon, 8% rare and 2% legendary, the same for everyone. Staying longer or going deeper changes nothing.
+**What does the Shop sell?** Decorations for your aquarium, and nothing else. Three are free. Thirteen are one-time purchases from US$0.99 to US$4.99, or you can get all of them, and every new one, with the Supporter pack for US$9.99. They show in your tank on iPhone and on your watch.
+
+**Can I pay to meet more animals or get better odds?** No. Who you meet depends on where you swim. The odds are 60% common, 30% uncommon, 8% rare and 2% legendary, the same for everyone. Staying longer or going deeper changes nothing.
 
 ## Privacy
 
@@ -31,11 +33,13 @@ Short answers about [Finn: Swim & Snorkel Buddy](/finn/), a free app for Apple W
 
 **What stays on my devices?** Your swims, your animals and your settings live on your Apple Watch and iPhone. Swims go from the watch to the iPhone directly, over Apple's own connection between your paired devices.
 
+**Does Finn use iCloud?** Yes, when iCloud is on for Finn. Your iPhone keeps a copy of Finn's own records in your private iCloud, so a new iPhone gets your swims, animals and tank back. Heart rate and other health numbers are never copied there. They stay in Apple Health. Finn's developer can't read your iCloud copy.
+
 **Where does my heart rate go?** Heart rate, energy, strokes, distance and laps are saved to Apple Health, where your other workouts are. Finn sends them nowhere else.
 
 **Does Finn track where I swim?** No. Finn takes one position fix at the surface at the start of a swim to decide which animals live in the water you are in. It records no route.
 
-**Is there analytics or advertising?** No analytics, no tracking, no advertising and no crash reporting.
+**Is there any analytics or advertising?** No analytics, no tracking, no advertising and no crash reporting.
 
 Full detail is in the [privacy policy](/finn/privacy).
 
