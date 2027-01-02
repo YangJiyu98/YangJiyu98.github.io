@@ -3,11 +3,11 @@ layout: finn
 title: Finn privacy policy
 description: "How Finn handles your information: no account, no server of its own, no tracking. Your swims stay on your devices and in your own private iCloud."
 permalink: /finn/privacy
-last_modified_at: 2026-11-22
+last_modified_at: 2027-01-02
 ---
 # Finn privacy policy
 
-_Last updated: 21 November 2026_
+_Last updated: 2 January 2027_
 
 Finn is a swim and snorkel companion for Apple Watch, with an iPhone app that comes with
 it. This policy explains what it does with your information. The short version:
@@ -49,8 +49,8 @@ your own private iCloud, which Finn's developer can't read.**
 - **Writes each swim to Apple Health** on your device, so it sits in Fitness alongside
   your other activity. Finn writes workouts, underwater depth, water temperature,
   distance, stroke count and active energy. You can turn this off at any time.
-- **Shows your last swim in Lock Screen and watch face widgets**, which read a small
-  summary stored on the device itself.
+- **Shows your tank and your last swim in widgets on the Home Screen, the Lock Screen
+  and the watch face**, which read a small summary stored on the device itself.
 
 ## Purchases and ratings
 

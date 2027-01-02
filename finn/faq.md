@@ -18,7 +18,9 @@ faq:
     a: "No. Finn is for fun. It gives no decompression, no-stop or ascent information, and it never asks you to go deeper or stay longer."
   - q: "How deep does Finn read?"
     a: "The depth sensor reads to 6 metres. Below that Finn keeps counting time but cannot show depth until you come back up."
-last_modified_at: 2026-11-22
+  - q: "Does Finn have widgets?"
+    a: "Yes. On the iPhone Home Screen, one shows your tank and another your last swim. The Lock Screen and the watch face can show your last swim too, with a small depth graph after a snorkel on a watch that reads depth."
+last_modified_at: 2027-01-02
 ---
 # Finn FAQ
 
@@ -56,7 +58,11 @@ Full detail is in the [privacy policy](/finn/privacy).
 
 **Which watches show depth and water temperature?** Apple Watch Ultra, and Series 10 and later. On other watches, such as the SE 3, Finn still times your swim, counts it and brings animals. You start those swims yourself with Start swim.
 
-**Does it work in a pool?** Yes. Set where you swim in the watch's Settings: Pool, with your pool's length, or Open water. A lap pool needs walls to turn at.
+**Does it work in a pool?** Yes. Set where you swim in the watch's Settings: Pool, with your pool's length, or Open water. A lap pool needs walls to turn at. After a pool swim, the watch shows the water temperature if it took one, on an Apple Watch Ultra or a Series 10 or later.
+
+## Widgets
+
+**Does Finn have widgets?** Yes. On the iPhone Home Screen, one shows your tank and another your last swim. The Lock Screen and the watch face can show your last swim too, with a small depth graph after a snorkel on a watch that reads depth.
 
 ## Water safety and limits
 

@@ -68,6 +68,11 @@
 .does{display:grid;gap:16px 28px}
 .does p{color:#C5D5DB;font-size:.97rem;line-height:1.5}
 .spec .pages a{padding:8px 0}
+.media{margin:0;max-width:360px}
+.media video,.media img{display:block;width:100%;height:auto;border-radius:14px}
+.media img{border-radius:22px;image-rendering:pixelated}
+.media figcaption{font-size:.85rem;color:var(--muted);margin-top:6px;line-height:1.4}
+.media+p{margin-top:16px}
 @media (min-width:720px){
   .spec section{display:grid;grid-template-columns:168px 1fr;column-gap:24px}
   .spec h2{margin-top:3px}
@@ -115,6 +120,14 @@
   </div>
 
   <div class="spec">
+    <section><h2>On a real wrist</h2><div>
+      <figure class="media">
+        <video id="wrist" muted loop playsinline controls preload="none" poster="/finn/assets/field/aquarium.jpg" width="720" height="900" aria-label="Video without sound: a wrist held out over the sea, with hills and a boat behind. The Apple Watch on it shows Finn's aquarium, where a manta ray, a whale shark and other pixel animals swim above seaweed and sand.">
+          <source src="/finn/assets/field/aquarium.mp4" type="video/mp4">
+        </video>
+        <figcaption>The aquarium on an Apple Watch, filmed from a boat.</figcaption>
+      </figure>
+    </div></section>
     <section><h2>Who it's for</h2><div>
       <p>Finn is for people who swim in pools and open water or snorkel, and want their time in the water to feel a bit more fun. It is not for diving, and it is not a dive computer.</p>
     </div></section>
@@ -126,12 +139,21 @@
       <p>Finn is free to download. There are no ads and no account. The Shop sells decorations for your aquarium as one-time purchases from US$0.99, or all of them, and every new one, with the Supporter pack for US$9.99. Money doesn't change which animals you meet or the odds.</p>
     </div></section>
     <section><h2>What it does</h2><div class="does">
-      <div><h3>A buddy on your wrist</h3><p>One animal swims with you on the watch screen. Everyone starts with Shelly, a sea turtle. You can pick any animal you have met as your buddy.</p></div>
+      <div><h3>A buddy on your wrist</h3><p>One animal swims with you on the watch screen. Everyone starts with Shelly, a sea turtle. You can pick any animal you have met as your buddy. After a pool swim, the watch shows the water temperature if it took one.</p></div>
       <div><h3>Meet who lives in the water</h3><p>After ten minutes in the water, someone new might turn up, at most once an hour. There are thirty animals. Where you swim decides who is around.</p></div>
       <div><h3>Fair odds, in the open</h3><p>60% common, 30% uncommon, 8% rare, 2% legendary. They are the same for everyone. Staying longer or going deeper never improves them.</p></div>
       <div><h3>A logbook that remembers</h3><p>Each swim is saved with its time, distance, pace and heart rate, and a strip of the water it happened in.</p></div>
       <div><h3>Works with Apple Health</h3><p>Finn's swims are written to Health, so they show up in Fitness. Swims you logged with other apps can come in from Health.</p></div>
-      <div><h3>Your aquarium on iPhone</h3><p>Tap the water for bubbles. Decorate the tank, and see it on your watch too. Make a wallpaper of your tank for your iPhone or your watch face.</p></div>
+      <div><h3>Your aquarium on iPhone</h3><p>Tap the water for bubbles, or a decoration to make it hop. Decorate the tank, and see it on your watch too. Make a wallpaper of your tank for your iPhone or your watch face.</p></div>
+    </div></section>
+    <section><h2>Widgets</h2><div>
+      <figure class="media">
+        <img src="/finn/assets/widget-tank.png" width="1014" height="474" loading="lazy" alt="Finn's medium Home Screen widget: a pixel tank with a clownfish, a turtle, a blue tang, a jellyfish and a crab among a shipwreck, a sea fan and a rubber duck">
+        <figcaption>Your tank on your Home Screen, medium size.</figcaption>
+      </figure>
+      <p>In the medium and large sizes, your buddy and some of the animals you've met swim among the decorations you placed, and drift a little through the day. The small size shows your buddy and how many animals you've met. Tap it to open your aquarium.</p>
+      <p>A second Home Screen widget shows your last swim: the day, how long you were in and who you met.</p>
+      <p>Your last swim can also go on your Lock Screen and watch face, with the day. After a snorkel with a depth reading, it draws a small graph of how deep you went.</p>
     </div></section>
     <section><h2>Privacy</h2><div>
       <p>Finn has no account and no server. Your swims, animals and settings live on your Apple Watch and iPhone, and travel between them directly. A copy of Finn's own records is kept in your private iCloud, so a new iPhone gets them back. Heart rate and other health numbers are saved to Apple Health and go nowhere else.</p>
@@ -317,6 +339,21 @@
   if (still.addEventListener) still.addEventListener('change', function () { layout(); run(); });
   window.addEventListener('resize', function () { layout(); boneF = -1; dance(); });
   layout(); run();
+})();
+</script>
+<script>
+// The wrist clip plays by itself once it is on screen, except with Reduce Motion: then it
+// stays on its poster until someone presses play.
+(function () {
+  var v = document.getElementById('wrist');
+  var still = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (still.matches || !('IntersectionObserver' in window)) return;
+  var seen = new IntersectionObserver(function (es) {
+    if (!es[es.length - 1].isIntersecting) return;
+    seen.disconnect();
+    if (!still.matches) { v.muted = true; var p = v.play(); if (p) p.catch(function () {}); }
+  }, {threshold: 0.5});
+  seen.observe(v);
 })();
 </script>
 </body>
